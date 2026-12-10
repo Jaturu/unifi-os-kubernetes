@@ -5,6 +5,32 @@ entries:
       artifacthub.io/category: networking
       artifacthub.io/license: MIT
     apiVersion: v2
+    appVersion: 6.0.24
+    created: "2026-12-10T09:43:03.904738287Z"
+    description: Self-hosted UniFi OS Server for Kubernetes
+    digest: 065fb429992ce654f1854ea0e8d9ceea2068349e02a966848455be72fb1882ea
+    home: https://github.com/Jaturu/unifi-os-kubernetes
+    icon: https://avatars.githubusercontent.com/u/4292837?s=200&v=4
+    keywords:
+    - unifi
+    - ubiquiti
+    - networking
+    - controller
+    kubeVersion: '>=1.25.0-0'
+    maintainers:
+    - name: Jaturu
+      url: https://github.com/Jaturu
+    name: unifi-os-server
+    sources:
+    - https://github.com/Jaturu/unifi-os-kubernetes
+    type: application
+    urls:
+    - https://github.com/Jaturu/unifi-os-kubernetes/releases/download/chart-0.2.21/unifi-os-server-0.2.21.tgz
+    version: 0.2.21
+  - annotations:
+      artifacthub.io/category: networking
+      artifacthub.io/license: MIT
+    apiVersion: v2
     appVersion: 5.1.42
     created: "2026-11-25T21:14:33.125341205Z"
     description: Self-hosted UniFi OS Server for Kubernetes
@@ -183,4 +209,4 @@ entries:
     urls:
     - https://github.com/Jaturu/unifi-os-kubernetes/releases/download/chart-0.2.14/unifi-os-server-0.2.14.tgz
     version: 0.2.14
-generated: "2026-11-25T21:14:33.125373072Z"
+generated: "2026-12-10T09:43:03.90477186Z"
